@@ -191,4 +191,3 @@ The tool processes tasks defined in the "Tasks" Google Sheet. Each task progress
 * **Input File Types:** Phase 1 currently focuses on PDF text extraction. Future enhancements could include direct DOCX text extraction or multimodal input (images, etc.) to the LLM.
 * **Advanced UI:** A custom sidebar or web app could provide a more user-friendly interface for task management and monitoring than direct sheet editing.
 * **Prompt Iteration:** The quality of the output is highly dependent on the prompts in `Prompts.gs`. Continuous iteration and refinement of these prompts will be key to improving results.
-
